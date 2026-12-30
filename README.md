@@ -367,6 +367,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 | 名称                                                                 | 中文介绍                                                                                           | 备注                                                                                        |
 | :------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------ |
+| [Altworthy](https://github.com/robertkeus/altworthy-mcp) | 查找 Gmail 等大型科技公司产品的替代方案，比较最多四款产品的所有权、价格和许可证，并查看来源及核对日期。 | [官方托管服务](https://altworthy.com/agents)，Streamable HTTP，查询免注册 |
 | [Alibaba Cloud OpenSearch](https://github.com/aliyun/alibabacloud-opensearch-mcp-server) | 阿里云 OpenSearch 官方集成，AI 代理通过标准化接口与 OpenSearch 交互的工具。                      | 官方实现 (Alibaba Cloud) 🎖️, 阿里云搜索服务。                                              |
 | [Exa](https://github.com/exa-labs/exa-mcp-server)                    | Exa 官方集成，使用专为 AI 设计的 Exa 搜索引擎进行搜索。                                             | 官方实现 (Exa) 🎖️, TypeScript 开发 📇, 云服务 ☁️, AI 专用搜索引擎。                         |
 | [Kagi Search](https://github.com/kagisearch/kagimcp)                 | Kagi 官方集成，使用 Kagi 的搜索 API 进行网页搜索。                                                 | 官方实现 (Kagi) 🎖️, TypeScript 开发 📇, 云服务 ☁️, Kagi 搜索引擎。 (用户列表为Py, awesome为TS) |
